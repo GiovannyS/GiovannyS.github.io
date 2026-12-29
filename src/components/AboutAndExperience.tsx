@@ -43,6 +43,27 @@ export function AboutAndExperience({ lang }: AboutAndExperienceProps) {
                 </div>
               ))}
             </div>
+
+            {/* Education & languages */}
+            <div className="surface-card mt-6 rounded-xl p-5 sm:p-6">
+              <h3 className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#2dd4bf]">
+                {uiCopy.about.educationTitle[lang]}
+              </h3>
+              <div className="mt-4 space-y-4">
+                {portfolioConfig.education.map((edu) => (
+                  <div
+                    key={edu.degree.es}
+                    className="flex flex-col justify-between gap-1 border-b border-white/[0.06] pb-3 last:border-b-0 last:pb-0 sm:flex-row sm:items-baseline"
+                  >
+                    <div>
+                      <p className="text-sm font-semibold text-[#eef1f5]">{edu.degree[lang]}</p>
+                      <p className="text-xs text-[#98a2b3]">{edu.institution}</p>
+                    </div>
+                    <span className="font-mono text-xs text-[#667085]">{edu.period}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
 
           {/* Technical stack column */}

@@ -18,6 +18,7 @@ export function ProjectsSection({ lang }: ProjectsSectionProps) {
 
   const filterButtons: { key: FilterOption; label: string }[] = [
     { key: 'all', label: uiCopy.projects.filters.all[lang] },
+    { key: 'corporate', label: uiCopy.projects.filters.corporate[lang] },
     { key: 'production', label: uiCopy.projects.filters.production[lang] },
     { key: 'in_development', label: uiCopy.projects.filters.in_development[lang] },
   ]
@@ -39,7 +40,7 @@ export function ProjectsSection({ lang }: ProjectsSectionProps) {
 
         {/* Status filter */}
         <div
-          className="inline-flex w-fit items-center rounded-lg border border-white/10 bg-white/[0.02] p-1"
+          className="inline-flex w-fit flex-wrap items-center rounded-lg border border-white/10 bg-white/[0.02] p-1"
           role="tablist"
           aria-label="Project status filter"
         >
@@ -67,7 +68,20 @@ export function ProjectsSection({ lang }: ProjectsSectionProps) {
       <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-2">
         {filteredProjects.map((project, index) => {
           const isProduction = project.status === 'production'
+          const isCorporate = project.status === 'corporate'
           const isFeaturedFullWidth = filteredProjects.length % 2 === 1 && index === 0
+
+          const badgeClass = isCorporate
+            ? 'bg-sky-400/10 text-sky-300'
+            : isProduction
+              ? 'bg-[#2dd4bf]/10 text-[#5eead4]'
+              : 'bg-amber-400/10 text-amber-300'
+
+          const dotClass = isCorporate
+            ? 'bg-sky-400'
+            : isProduction
+              ? 'bg-[#2dd4bf]'
+              : 'bg-amber-400'
 
           return (
             <article
@@ -85,28 +99,22 @@ export function ProjectsSection({ lang }: ProjectsSectionProps) {
                   </span>
 
                   <span
-                    className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-mono text-[11px] font-medium ${
-                      isProduction
-                        ? 'bg-[#2dd4bf]/10 text-[#5eead4]'
-                        : 'bg-amber-400/10 text-amber-300'
-                    }`}
+                    className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-mono text-[11px] font-medium ${badgeClass}`}
                   >
-                    <span
-                      className={`h-1.5 w-1.5 rounded-full ${
-                        isProduction ? 'bg-[#2dd4bf]' : 'bg-amber-400'
-                      }`}
-                    />
+                    <span className={`h-1.5 w-1.5 rounded-full ${dotClass}`} />
                     {uiCopy.projects.statusLabels[project.status][lang]}
                   </span>
                 </div>
 
-                {/* Title & repo name */}
+                {/* Title & optional repo name */}
                 <h3 className="mt-4 text-xl font-semibold tracking-tight text-[#f5f7fa]">
                   {project.name}
                 </h3>
-                <p className="mt-1 font-mono text-xs text-[#667085]">
-                  github.com/GiovannyS/{project.repoName}
-                </p>
+                {project.repoName && (
+                  <p className="mt-1 font-mono text-xs text-[#667085]">
+                    github.com/GiovannyS/{project.repoName}
+                  </p>
+                )}
 
                 {/* Description */}
                 <p className="mt-4 text-sm leading-relaxed text-[#cbd5e1]">
