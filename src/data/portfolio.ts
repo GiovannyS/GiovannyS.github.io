@@ -54,24 +54,24 @@ export const portfolioConfig = {
     shortName: 'GiovannyS',
     brand: 'AlGio tech Group, C.A.',
     location: {
-      es: 'Venezuela · +15 años de experiencia · Disponible para trabajo remoto internacional',
-      en: 'Venezuela · 15+ years experience · Available for international remote roles',
+      es: 'Venezuela · +15 años de experiencia · Disponible para trabajo remoto',
+      en: 'Venezuela · 15+ years of experience · Available for remote roles',
     },
     role: {
-      es: 'Ingeniero de Software Senior Full-Stack & Cofundador en AlGio tech Group',
-      en: 'Senior Full-Stack Software Engineer & Co-Founder at AlGio tech Group',
+      es: 'Desarrollador de Software Full-Stack · AlGio tech Group',
+      en: 'Full-Stack Software Developer · AlGio tech Group',
     },
     heroHeadline: {
-      es: 'Más de 15 años construyendo software empresarial, automatización corporativa y productos web auditables.',
-      en: '15+ years building enterprise software, corporate automation, and auditable web products.',
+      es: 'Más de 15 años desarrollando sistemas empresariales, automatizaciones y aplicaciones web.',
+      en: '15+ years building business software, internal automations, and web applications.',
     },
     heroSubheadline: {
-      es: 'De sistemas de misión crítica en energía (Chevron como tercero), aviación (Avior) y consultoría ERP, a plataformas modernas con C#, Angular, TypeScript, Power Platform y desarrollo potenciado por IA bajo auditoría técnica rigurosa.',
-      en: 'From mission-critical systems in energy (Chevron contractor), aviation (Avior), and ERP consulting to modern platforms with C#, Angular, TypeScript, Power Platform, and AI-augmented engineering under strict technical auditing.',
+      es: 'Experiencia directa en C#/.NET, Angular, bases de datos relacionales, Power Platform y Power BI en empresas como Chevron (como tercero), Avior, Global Advisor Consultores y Supéra-t. Actualmente también desarrollo productos propios en AlGio tech Group.',
+      en: 'Hands-on experience with C#/.NET, Angular, relational databases, Power Platform, and Power BI across Chevron (contractor), Avior, Global Advisor Consultores, and Supéra-t. Currently also building proprietary products at AlGio tech Group.',
     },
     availability: {
-      es: 'Abierto a contratación senior en equipos tech y consultoría técnica a medida',
-      en: 'Open to senior engineering roles and tailored technical consulting',
+      es: 'Disponible para contratación en equipos de desarrollo y proyectos a medida',
+      en: 'Available for engineering roles and custom software projects',
     },
     // Coloca tu PDF en /public/CV-Giovanny-Salotto.pdf para habilitar la descarga directa
     cvUrl: '/CV-Giovanny-Salotto.pdf',
@@ -99,56 +99,56 @@ export const portfolioConfig = {
     {
       value: '15+',
       label: {
-        es: 'Años de trayectoria en ingeniería de software (2011–2026)',
-        en: 'Years of software engineering experience (2011–2026)',
+        es: 'Años desarrollando software en producción (2011–2026)',
+        en: 'Years building production software (2011–2026)',
       },
     },
     {
       value: '4',
       label: {
-        es: 'Sectores clave: Oil & Gas, Aviación, ERP y Fintech',
-        en: 'Core industries: Oil & Gas, Aviation, ERP & Fintech',
+        es: 'Empresas en energía, aviación, consultoría ERP y software',
+        en: 'Organizations across energy, aviation, ERP consulting & software',
       },
     },
     {
-      value: 'AI + Audit',
+      value: 'End-to-End',
       label: {
-        es: 'Velocidad con IA + auditoría senior continua de código',
-        en: 'AI-accelerated delivery + continuous senior code auditing',
+        es: 'Lógica de negocio, bases de datos, APIs, web y reportería',
+        en: 'Business logic, databases, APIs, web apps & reporting',
       },
     },
   ],
 
   about: {
     title: {
-      es: 'Criterio senior, arquitectura auditable y velocidad potenciada por IA',
-      en: 'Senior engineering judgment, auditable architecture, and AI-accelerated delivery',
+      es: 'Experiencia práctica en sistemas que operan todos los días',
+      en: 'Practical experience building systems people rely on every day',
     },
     paragraphs: {
       es: [
-        'Con más de 15 años desarrollando software en entornos reales de negocio —desde casas de software y aerolíneas hasta consultoría ERP y operaciones multinacionales en el sector petrolero— mi enfoque siempre ha sido convertir procesos complejos en sistemas claros, confiables y auditables.',
-        'Actualmente integro herramientas modernas de Inteligencia Artificial en mi flujo diario de ingeniería para multiplicar la velocidad de entrega sin comprometer la calidad: cada pieza generada pasa por revisión arquitectónica, control de seguridad y auditoría constante del código.',
-        'A través de mi emprendimiento (AlGio tech Group) estoy construyendo una suite administrativa, contable y de nómina para PyMEs escalable a grandes empresas, junto con soluciones fintech P2P ya finalizadas y desarrollos web a medida, al tiempo que sigo abierto a integrarme a equipos de ingeniería exigentes.',
+        'Empecé a programar en 2011 en casa de software y desde entonces he pasado por distintos entornos: desarrollo de aplicaciones y APIs para aviación en Avior, soporte a nivel de base de datos y reportes en Saint en Global Advisor Consultores, y automatización de procesos internos y Power BI en Chevron como tercero.',
+        'Mi base técnica está en C#/.NET, Angular, ASP.NET MVC, PHP y bases de datos relacionales (SQL Server, PostgreSQL y MySQL). Cuando trabajo en proyectos personales o tecnologías fuera de mi stack habitual, me apoyo en herramientas modernas de desarrollo asistido revisando y auditando el código paso a paso para mantener el control de la calidad.',
+        'En paralelo a mi disponibilidad para integrarme a un equipo de desarrollo, llevo adelante AlGio tech Group, donde estamos construyendo una suite administrativa, contable y de nómina para PyMEs y empresas más grandes, además de herramientas contables P2P y sitios web para clientes.',
       ],
       en: [
-        'With over 15 years of hands-on software engineering across software houses, aviation, ERP consulting, and multinational oil & gas operations, my focus has always been turning complex business processes into reliable, auditable systems.',
-        'Today I combine that senior foundation with modern AI-assisted development tools to accelerate delivery without sacrificing craftsmanship—applying continuous architectural review and strict code auditing to every AI-generated component.',
-        'Through my venture (AlGio tech Group), I am building an administrative, accounting, and payroll suite for SMBs that scales to large enterprises, alongside completed P2P financial tooling and custom client web platforms, while remaining open to high-impact engineering roles.',
+        'I started programming in 2011 at a software house and have since worked across several industries: web applications and APIs for aviation at Avior, database-level Saint ERP support and custom reporting at Global Advisor Consultores, and internal process automation plus Power BI reporting at Chevron as a contractor.',
+        'My core hands-on stack is C#/.NET, Angular, ASP.NET MVC, PHP, and relational databases (SQL Server, PostgreSQL, and MySQL). For side projects or ecosystems outside my primary stack, I also use modern assisted development tooling while reviewing and auditing the code directly to keep quality and reliability intact.',
+        'Alongside being open to full-time engineering roles, I run AlGio tech Group, where we are building an administrative, accounting, and payroll suite for small, medium, and larger businesses, as well as P2P accounting tools and client websites.',
       ],
     },
     pillars: [
       {
-        title: { es: 'Ingeniería Senior & Auditoría IA', en: 'Senior Engineering & AI Auditing' },
+        title: { es: 'Equipos de desarrollo', en: 'Engineering teams' },
         description: {
-          es: 'Aprovecho agentes de IA para entregar más rápido, respaldado por 15+ años de criterio en C#, bases de datos y auditoría rigurosa de cada línea que va a producción.',
-          en: 'Leveraging AI agents for rapid execution backed by 15+ years of C#, database, and systems judgment—auditing every line before production.',
+          es: 'Experiencia comprobada en C#/.NET, Angular, MVC, APIs, bases de datos SQL y automatización corporativa con Power Platform y Power BI.',
+          en: 'Proven experience in C#/.NET, Angular, MVC, APIs, SQL databases, and corporate automation with Power Platform and Power BI.',
         },
       },
       {
-        title: { es: 'Consultoría & AlGio tech Group', en: 'Consulting & AlGio tech Group' },
+        title: { es: 'Proyectos propios y clientes', en: 'Products & client work' },
         description: {
-          es: 'Suites administrativas, contables y de nómina, automatización corporativa (Power Platform / Power BI) y sitios web a medida para empresas.',
-          en: 'Administrative, accounting, and payroll suites, corporate automation (Power Platform / Power BI), and custom web platforms for businesses.',
+          es: 'Desarrollo de software administrativo, contable y de nómina en AlGio tech Group, además de herramientas P2P y sitios web institucionales.',
+          en: 'Building administrative, accounting, and payroll software at AlGio tech Group, plus P2P accounting tools and business websites.',
         },
       },
     ],
@@ -164,20 +164,20 @@ export const portfolioConfig = {
       year: '2026',
       clientOrOrg: 'AlGio tech Group, C.A.',
       summary: {
-        es: 'Suite integral administrativa, contable y de nómina diseñada para pequeños y medianos empresarios, con arquitectura escalable preparada también para grandes empresas.',
-        en: 'Comprehensive administrative, accounting, and payroll suite built for small and medium businesses, with scalable architecture ready for enterprise growth.',
+        es: 'Suite administrativa, contable y de nómina pensada para pequeños y medianos empresarios, diseñada también para escalar a empresas más grandes.',
+        en: 'Administrative, accounting, and payroll suite built for small and medium businesses, designed to scale for larger companies as well.',
       },
       highlights: {
         es: [
-          'Cobertura modular de gestión administrativa, contabilidad y nómina en una sola plataforma.',
-          'Sitio institucional y arquitectura de producto en evolución continua bajo AlGio tech Group.',
+          'Módulos integrados de administración, contabilidad y nómina en un mismo entorno.',
+          'Sitio institucional y producto en desarrollo activo dentro de AlGio tech Group.',
         ],
         en: [
-          'Modular coverage of administrative operations, accounting, and payroll in one unified suite.',
-          'Institutional web platform and core product actively evolving under AlGio tech Group.',
+          'Integrated administration, accounting, and payroll modules in one system.',
+          'Institutional site and core product under active development at AlGio tech Group.',
         ],
       },
-      stack: ['Enterprise Suite', 'ERP / Nómina', 'Web Architecture', 'Cloudflare Pages'],
+      stack: ['ERP / Nómina', 'Contabilidad', 'Web', 'Cloudflare Pages'],
       liveUrl: '',
       isPrivateRepo: true,
     },
@@ -188,22 +188,22 @@ export const portfolioConfig = {
       status: 'production',
       category: 'fintech',
       year: '2026',
-      clientOrOrg: 'Producto finalizado · Fintech & Contabilidad',
+      clientOrOrg: 'Aplicación finalizada · Contabilidad P2P',
       summary: {
-        es: 'Aplicación finalizada que asiste al contador público en la conciliación y generación de balances de actividad económica para operaciones P2P (Binance y banca venezolana).',
-        en: 'Completed production application assisting accountants with reconciliation and economic activity balance reporting for P2P operations (Binance & Venezuelan banking).',
+        es: 'Aplicación terminada que ayuda al contador a conciliar operaciones y armar balances de actividad económica en transacciones P2P (Binance y banca venezolana).',
+        en: 'Completed application that helps accountants reconcile P2P trades and prepare economic activity balances across Binance and Venezuelan banks.',
       },
       highlights: {
         es: [
-          'Cruce auditable entre operaciones P2P y movimientos bancarios para soporte contable real.',
-          'Evolucionada desde prototipo web (p2p-consiliator) a aplicación tipada en TypeScript.',
+          'Cruce ordenado y verificable entre movimientos P2P y registros bancarios.',
+          'Evolucionada desde el prototipo inicial (p2p-consiliator) a una versión estructurada en TypeScript.',
         ],
         en: [
-          'Auditable matching between P2P trades and bank movements built for real accounting workflows.',
-          'Evolved from an HTML prototype (p2p-consiliator) into a strongly typed TypeScript application.',
+          'Clear, auditable matching between P2P trades and bank statements.',
+          'Evolved from the initial HTML prototype (p2p-consiliator) into a typed TypeScript app.',
         ],
       },
-      stack: ['TypeScript', 'React', 'Fintech Logic', 'Audit Trails'],
+      stack: ['TypeScript', 'Conciliación P2P', 'Balances Contables', 'Web'],
       liveUrl: '',
       repoUrl: 'https://github.com/GiovannyS/app-p2p-auditable-main',
       isPrivateRepo: false,
@@ -217,20 +217,20 @@ export const portfolioConfig = {
       year: '2026',
       clientOrOrg: 'Cliente · Servicios Profesionales',
       summary: {
-        es: 'Presencia digital profesional desarrollada a petición de cliente para firma de Contaduría Pública, enfocada en claridad de servicios, confianza institucional y contacto directo.',
-        en: 'Custom client website for a Certified Public Accountant practice, focused on service clarity, institutional credibility, and direct client inquiries.',
+        es: 'Sitio web desarrollado para una profesional de la Contaduría Pública, enfocado en presentar sus servicios de forma clara y facilitar el contacto directo.',
+        en: 'Website built for a Certified Public Accountant, focused on presenting services clearly and making client inquiries straightforward.',
       },
       highlights: {
         es: [
-          'Diseño limpio, veloz y adaptable a dispositivos móviles sin dependencias innecesarias.',
-          'Estructura orientada a servicios contables, asesoría fiscal y captación de clientes.',
+          'Implementación ligera, rápida y adaptable a teléfonos y escritorio.',
+          'Estructura directa orientada a servicios contables y asesoría fiscal.',
         ],
         en: [
-          'Fast, responsive, lightweight build with zero unnecessary runtime overhead.',
-          'Structured around accounting services, tax advisory, and direct client acquisition.',
+          'Lightweight, fast, and responsive across mobile and desktop.',
+          'Straightforward layout focused on accounting and tax advisory services.',
         ],
       },
-      stack: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design'],
+      stack: ['HTML5', 'CSS3', 'JavaScript', 'Diseño Responsivo'],
       liveUrl: '',
       isPrivateRepo: true,
     },
@@ -243,20 +243,20 @@ export const portfolioConfig = {
       year: '2026',
       clientOrOrg: 'Desarrollo propio · CRM',
       summary: {
-        es: 'Sistema CRM desarrollado en Python para centralizar prospectos, seguimiento comercial, pipelines de atención y automatización de relaciones con clientes.',
-        en: 'Python-powered CRM system designed to centralize leads, sales pipelines, customer follow-ups, and client relationship workflows.',
+        es: 'Herramienta CRM en desarrollo para organizar prospectos, seguimiento comercial y atención a clientes desde un solo panel.',
+        en: 'CRM tool under development to organize leads, sales follow-ups, and customer tracking in one place.',
       },
       highlights: {
         es: [
-          'Backend en Python estructurado para integraciones de mensajería y gestión de embudos.',
-          'Visibilidad en tiempo real del estado de cada oportunidad comercial.',
+          'Gestión de clientes y etapas de seguimiento pensada para equipos comerciales pequeños.',
+          'Proyecto propio desarrollado y auditado en Python.',
         ],
         en: [
-          'Python backend structured for messaging integrations and pipeline automation.',
-          'Real-time visibility into every customer conversation and deal stage.',
+          'Lead and pipeline tracking geared toward small commercial teams.',
+          'Personal project built and audited in Python.',
         ],
       },
-      stack: ['Python', 'CRM', 'APIs', 'Automation'],
+      stack: ['CRM', 'APIs', 'Python (asistido)', 'Automatización'],
       liveUrl: '',
       isPrivateRepo: true,
     },
@@ -269,20 +269,20 @@ export const portfolioConfig = {
       year: '2026',
       clientOrOrg: 'Arquitectura C# / .NET',
       summary: {
-        es: 'Plataforma de facturación y gestión comercial en C# orientada a evolucionar hacia un modelo SaaS multiempresa con control de clientes, comprobantes y reportes.',
-        en: 'Commercial invoicing and billing platform built in C#, architected to scale into a multi-tenant SaaS solution with client management and reporting.',
+        es: 'Sistema de facturación comercial en C# pensado para evolucionar hacia un esquema SaaS multiempresa con control de clientes, comprobantes y reportes.',
+        en: 'Commercial billing system in C# designed to grow into a multi-tenant SaaS platform with client management, invoicing, and reporting.',
       },
       highlights: {
         es: [
-          'Lógica de negocio fuertemente tipada en C# para integridad en cálculos fiscales y totales.',
-          'Base preparada para arquitectura SaaS multiempresa (SaasBillingPlatform).',
+          'Lógica de facturación e impuestos implementada en C# con enfoque en consistencia de datos.',
+          'Estructura base preparada para operación multiempresa (SaasBillingPlatform).',
         ],
         en: [
-          'Strongly typed C# business logic ensuring precision across tax calculations and totals.',
-          'Foundation engineered for multi-tenant SaaS billing (SaasBillingPlatform).',
+          'Invoicing and tax calculation logic implemented in C# with a focus on data consistency.',
+          'Base architecture prepared for multi-company SaaS operation (SaasBillingPlatform).',
         ],
       },
-      stack: ['C#', '.NET', 'Billing Engine', 'SaaS Architecture'],
+      stack: ['C#', '.NET', 'Facturación', 'SQL'],
       liveUrl: '',
       isPrivateRepo: true,
     },
@@ -299,25 +299,25 @@ export const portfolioConfig = {
   experience: [
     {
       role: {
-        es: 'Cofundador & Ingeniero de Software Full-Stack',
-        en: 'Co-Founder & Full-Stack Software Engineer',
+        es: 'Cofundador & Desarrollador Full-Stack',
+        en: 'Co-Founder & Full-Stack Developer',
       },
       organization: 'AlGio tech Group, C.A.',
       period: { es: 'Actualidad', en: 'Present' },
       summary: {
-        es: 'Dirección técnica y desarrollo de productos propios y soluciones a medida, combinando arquitectura empresarial con flujos de desarrollo asistidos por IA bajo auditoría continua de código.',
-        en: 'Technical leadership and development of proprietary products and bespoke client solutions, combining enterprise architecture with AI-assisted workflows under continuous code auditing.',
+        es: 'Desarrollo de productos propios y proyectos web a petición de clientes, combinando mi experiencia en sistemas administrativos con herramientas modernas de desarrollo.',
+        en: 'Building proprietary products and client web projects, combining enterprise administrative software experience with modern web tooling.',
       },
       highlights: {
         es: [
-          'Desarrollo de suite administrativa, contable y de nómina (ALAS Software) orientada a PyMEs y escalable a grandes empresas.',
-          'Entrega de aplicación finalizada de conciliación y balances contables para actividad económica P2P.',
-          'Desarrollo de sitios web profesionales a medida para clientes del sector corporativo y contable.',
+          'Desarrollo de una suite administrativa, contable y de nómina (ALAS Software) para PyMEs, escalable a grandes empresas.',
+          'Entrega de aplicación finalizada para apoyar a contadores en balances de actividad económica P2P.',
+          'Desarrollo de sitios web profesionales a medida para clientes.',
         ],
         en: [
-          'Building an administrative, accounting, and payroll suite (ALAS Software) tailored for SMBs and scalable to enterprises.',
-          'Shipped a completed P2P economic activity reconciliation and balance reporting app for accountants.',
-          'Delivering custom professional websites for corporate and accounting clients.',
+          'Building an administrative, accounting, and payroll suite (ALAS Software) for SMBs, scalable to larger enterprises.',
+          'Delivered a completed application helping accountants prepare P2P economic activity balances.',
+          'Built custom websites for professional and business clients.',
         ],
       },
     },
@@ -329,43 +329,43 @@ export const portfolioConfig = {
       organization: 'Chevron',
       period: { es: '2023 — 2026', en: '2023 — 2026' },
       summary: {
-        es: 'Desarrollo de aplicaciones corporativas internas, automatización de procesos críticos y reportería analítica para operaciones del sector petrolero bajo estándares multinacionales.',
-        en: 'Built internal corporate applications, mission-critical process automations, and analytical reporting for oil & gas operations under multinational standards.',
+        es: 'Desarrollo de herramientas internas para automatizar procesos operativos y administrativos, además de reportería analítica en Power BI.',
+        en: 'Built internal tools to automate operational and administrative processes, along with analytical reporting in Power BI.',
       },
       highlights: {
         es: [
-          'Sistema interno de solicitud de vacaciones y cálculo/pago de bono vacacional desarrollado en C# y Angular.',
-          'Automatización en Microsoft Power Platform para la reactivación y gestión de solicitudes de pago de deuda de empresa mixta a proveedores, estructurando la información en parámetros auditables.',
-          'Diseño de reportes ejecutivos y operativos en Power BI sobre datos de pozos petroleros, además de múltiples automatizaciones internas.',
+          'Automatización de solicitud de vacaciones y pago de bono vacacional en C# y Angular.',
+          'Desarrollo en Microsoft Power Platform para gestionar solicitudes de pago de deuda de empresa mixta a proveedores tras su reactivación, consolidando los datos bajo parámetros auditables.',
+          'Elaboración de reportes en Power BI sobre datos de pozos petroleros y otras automatizaciones internas.',
         ],
         en: [
-          'Built an internal vacation request and vacation bonus payment automation system using C# and Angular.',
-          'Engineered a Microsoft Power Platform workflow for joint-venture vendor debt payment requests after reactivation, structuring collected financial data under auditable parameters.',
-          'Created Power BI analytical reports for oil well operational data alongside additional internal process automations.',
+          'Automated employee vacation requests and vacation bonus payment workflows using C# and Angular.',
+          'Built a Microsoft Power Platform solution for joint-venture vendor debt payment requests, collecting and structuring data under auditable parameters.',
+          'Built Power BI reports for oil well operational data alongside additional internal automations.',
         ],
       },
     },
     {
       role: {
-        es: 'Coordinador de Soporte & Especialista de Base de Datos',
-        en: 'Support Coordinator & Database Specialist',
+        es: 'Coordinador de Soporte (Base de Datos & Saint)',
+        en: 'Support Coordinator (Databases & Saint ERP)',
       },
       organization: 'Global Advisor Consultores',
       period: { es: '2020 — 2023', en: '2020 — 2023' },
       summary: {
-        es: 'Coordinación de soporte técnico avanzado para la suite administrativa Saint, enfocado en integridad de bases de datos, reportería a medida y resolución de incidencias.',
-        en: 'Led technical support operations for the Saint ERP suite, specializing in database-level troubleshooting, custom reporting, and user issue resolution.',
+        es: 'Coordinación de soporte técnico en la plataforma administrativa Saint, trabajando directamente sobre bases de datos, reportes a medida y resolución de fallas.',
+        en: 'Coordinated technical support for the Saint administrative platform, working directly on databases, custom reports, and incident resolution.',
       },
       highlights: {
         es: [
-          'Soporte directo en la aplicación Saint a nivel de base de datos relacional.',
-          'Creación de reportes personalizados para equipos administrativos y financieros.',
-          'Diagnóstico y corrección de fallas operativas de usuarios en entornos productivos.',
+          'Soporte directo sobre la aplicación Saint a nivel de base de datos.',
+          'Creación de reportes personalizados según los requerimientos operativos de cada cliente.',
+          'Diagnóstico y corrección de fallas reportadas por usuarios.',
         ],
         en: [
-          'Delivered database-level technical support for Saint administrative systems.',
-          'Developed custom business reports tailored to administrative and financial workflows.',
-          'Diagnosed and resolved production user incidents with fast turnaround.',
+          'Provided database-level support for Saint administrative installations.',
+          'Created custom reports tailored to client operational requirements.',
+          'Troubleshot and resolved production user issues.',
         ],
       },
     },
@@ -377,19 +377,19 @@ export const portfolioConfig = {
       organization: 'Avior',
       period: { es: '2016 — 2020', en: '2016 — 2020' },
       summary: {
-        es: 'Desarrollo de aplicaciones web corporativas y APIs en C# (ASP.NET MVC y Razor) para procesos internos de talento humano y experiencia del pasajero en aviación.',
-        en: 'Developed corporate web applications and APIs in C# (ASP.NET MVC and Razor) supporting internal HR workflows and passenger experience in aviation.',
+        es: 'Desarrollo de aplicaciones web corporativas en ASP.NET MVC con C# y Razor, además de servicios API para procesos internos y seguimiento de equipaje.',
+        en: 'Developed corporate web applications in ASP.NET MVC with C# and Razor, plus APIs supporting internal HR processes and baggage tracking.',
       },
       highlights: {
         es: [
-          'Aplicación de tracking de equipaje para pasajeros, permitiendo rastrear el estado y etapa de la maleta durante el proceso de embarque del vuelo.',
-          'Portal interno de gestión de vacaciones y beneficios vacacionales para el personal de la aerolínea.',
-          'Construcción de aplicaciones web MVC con C#, Razor y servicios API integrados.',
+          'Aplicación de tracking de equipaje para pasajeros, mostrando el estado de la maleta en cada etapa del embarque del vuelo.',
+          'Sistema interno para gestión y solicitud de vacaciones y beneficios del personal.',
+          'Desarrollo de aplicaciones web MVC en C#, Razor y construcción de APIs.',
         ],
         en: [
-          'Built a passenger baggage tracking application displaying real-time luggage status across flight boarding stages.',
-          'Engineered an internal employee portal for vacation requests and benefits management.',
-          'Designed and maintained ASP.NET MVC applications with C#, Razor, and REST APIs.',
+          'Built a passenger baggage tracking app showing luggage status across flight boarding stages.',
+          'Developed an internal system for employee vacation requests and benefits.',
+          'Built ASP.NET MVC web apps with C#, Razor, and supporting APIs.',
         ],
       },
     },
@@ -401,19 +401,19 @@ export const portfolioConfig = {
       organization: 'Supéra-t Casa de Software',
       period: { es: '2011 — 2016', en: '2011 — 2016' },
       summary: {
-        es: 'Etapa fundacional como programador desarrollando lógica de negocio, aplicaciones de escritorio y soluciones web multiplataforma para clientes empresariales.',
-        en: 'Foundational engineering role building business logic, desktop software, and web solutions across multiple relational database engines for enterprise clients.',
+        es: 'Desarrollo de aplicaciones empresariales, lógica de negocio y manejo de bases de datos relacionales para distintos proyectos de la casa de software.',
+        en: 'Built business applications, core backend logic, and relational database solutions across multiple software house projects.',
       },
       highlights: {
         es: [
-          'Desarrollo de aplicaciones y lógica de negocio en C#, Visual Basic, PHP y entorno web.',
-          'Diseño, consultas y mantenimiento sobre SQL Server, PostgreSQL y MySQL.',
-          'Construcción de bases sólidas en arquitectura de software empresarial y ciclo de vida completo.',
+          'Programación en C#, Visual Basic, PHP y entorno web.',
+          'Trabajo diario con SQL Server, PostgreSQL y MySQL.',
+          'Implementación de lógica de negocio y mantenimiento de sistemas en producción.',
         ],
         en: [
-          'Developed business applications and core logic using C#, Visual Basic, PHP, and web technologies.',
-          'Managed database schemas, queries, and maintenance across SQL Server, PostgreSQL, and MySQL.',
-          'Built strong foundations in enterprise software architecture and full-lifecycle delivery.',
+          'Programmed in C#, Visual Basic, PHP, and web technologies.',
+          'Worked daily with SQL Server, PostgreSQL, and MySQL.',
+          'Implemented business logic and maintained production systems.',
         ],
       },
     },
@@ -421,20 +421,20 @@ export const portfolioConfig = {
 
   skillGroups: [
     {
-      title: { es: 'Lenguajes & Frameworks', en: 'Languages & Frameworks' },
-      items: ['C# / .NET', 'ASP.NET MVC / Razor', 'Angular', 'TypeScript', 'React', 'Python', 'PHP', 'Visual Basic'],
+      title: { es: 'Dominio principal (Hands-on)', en: 'Core Stack (Hands-on)' },
+      items: ['C# / .NET', 'ASP.NET MVC / Razor', 'Angular', 'TypeScript', 'PHP', 'Visual Basic'],
     },
     {
-      title: { es: 'Bases de Datos & BI', en: 'Databases & BI' },
-      items: ['SQL Server', 'PostgreSQL', 'MySQL', 'Power BI', 'Reportes Personalizados', 'Saint ERP (DB)'],
+      title: { es: 'Bases de datos & BI', en: 'Databases & BI' },
+      items: ['SQL Server', 'PostgreSQL', 'MySQL', 'Power BI', 'Reportes a medida', 'Saint ERP (BD)'],
     },
     {
-      title: { es: 'Automatización & Arquitectura', en: 'Automation & Architecture' },
-      items: ['Microsoft Power Platform', 'REST APIs', 'Sistemas ERP / Nómina', 'Conciliación Fintech P2P', 'Parámetros Auditables'],
+      title: { es: 'Automatización & Arquitectura', en: 'Automation & Backend' },
+      items: ['Microsoft Power Platform', 'REST APIs', 'Sistemas ERP / Nómina', 'Conciliación P2P'],
     },
     {
-      title: { es: 'Flujo Moderno & Cloud', en: 'Modern Workflow & Cloud' },
-      items: ['AI-Augmented Dev & Code Audit', 'Git & GitHub Actions', 'Vite / Tailwind CSS', 'GitHub Pages', 'Cloudflare Pages'],
+      title: { es: 'Herramientas & Stack asistido', en: 'Tooling & Assisted Stack' },
+      items: ['Git & GitHub', 'Cloudflare Pages', 'React (asistido / auditoría)', 'Python (asistido / auditoría)', 'Tailwind CSS'],
     },
   ] as SkillGroup[],
 }
@@ -449,15 +449,15 @@ export const uiCopy = {
   },
   hero: {
     viewProjects: { es: 'Ver proyectos', en: 'View projects' },
-    contactMe: { es: 'Hablemos', en: 'Get in touch' },
+    contactMe: { es: 'Contacto', en: 'Contact' },
     downloadCv: { es: 'CV en PDF', en: 'Resume PDF' },
   },
   projects: {
-    eyebrow: { es: 'DESARROLLOS SELECCIONADOS', en: 'SELECTED WORK' },
-    title: { es: 'Proyectos en producción y en desarrollo', en: 'Production & active projects' },
+    eyebrow: { es: 'PROYECTOS PROPIOS Y CLIENTES', en: 'PERSONAL & CLIENT WORK' },
+    title: { es: 'Desarrollos activos y finalizados', en: 'Shipped & active projects' },
     subtitle: {
-      es: 'Productos propios, plataformas contables y desarrollos web construidos en paralelo a mi trayectoria corporativa.',
-      en: 'Proprietary products, accounting platforms, and client web projects built alongside my corporate engineering career.',
+      es: 'Sistemas propios, herramientas contables y sitios web desarrollados en paralelo a mi trayectoria en empresas.',
+      en: 'Proprietary systems, accounting tools, and client websites built alongside my corporate career.',
     },
     filters: {
       all: { es: 'Todos', en: 'All' },
@@ -473,24 +473,24 @@ export const uiCopy = {
     privateRepoNote: { es: 'Repositorio privado · Demo disponible bajo solicitud', en: 'Private repo · Demo available on request' },
   },
   about: {
-    eyebrow: { es: 'PERFIL PROFESIONAL', en: 'ABOUT ME' },
+    eyebrow: { es: 'SOBRE MÍ', en: 'ABOUT ME' },
     stackTitle: { es: 'Stack técnico y herramientas', en: 'Technical stack & tools' },
   },
   experience: {
     eyebrow: { es: 'TRAYECTORIA (2011 — 2026)', en: 'EXPERIENCE (2011 — 2026)' },
-    title: { es: '15 años desarrollando software en empresas reales', en: '15 years building software across real-world enterprises' },
-    cvCardTitle: { es: '¿Buscas un resumen ejecutivo para tu equipo?', en: 'Need an executive summary for your hiring team?' },
+    title: { es: 'Experiencia laboral', en: 'Work experience' },
+    cvCardTitle: { es: '¿Necesitas mi currículum en PDF?', en: 'Need my resume in PDF?' },
     cvCardText: {
-      es: 'Descarga mi currículum en PDF o escríbeme directamente para coordinar una entrevista técnica o evaluar tu proyecto.',
-      en: 'Download my PDF resume or reach out directly to schedule a technical interview or discuss your project.',
+      es: 'Descarga el resumen de mi trayectoria o escríbeme directamente para coordinar una conversación.',
+      en: 'Download my resume or reach out directly to schedule a conversation.',
     },
   },
   contact: {
-    eyebrow: { es: 'CONTACTO DIRECTO', en: 'GET IN TOUCH' },
-    title: { es: '¿Tienes una vacante o un proyecto en mente?', en: 'Have a role or project in mind?' },
+    eyebrow: { es: 'CONTACTO', en: 'CONTACT' },
+    title: { es: '¿Tienes una oportunidad laboral o un proyecto?', en: 'Have a role or project in mind?' },
     subtitle: {
-      es: 'Respondo rápido tanto para oportunidades de contratación Senior Full-Stack como para desarrollos a medida con AlGio tech Group.',
-      en: 'I respond promptly to Senior Full-Stack hiring inquiries as well as custom software engagements through AlGio tech Group.',
+      es: 'Puedes escribirme directamente por correo, LinkedIn o mediante este formulario.',
+      en: 'Feel free to reach out via email, LinkedIn, or the form below.',
     },
     directChannels: { es: 'Canales directos', en: 'Direct channels' },
     form: {
@@ -506,15 +506,15 @@ export const uiCopy = {
       },
       message: { es: 'Mensaje', en: 'Message' },
       messagePlaceholder: {
-        es: 'Cuéntame sobre el rol, el equipo o el proyecto que tienes en mente...',
-        en: 'Tell me about the role, team, or project you have in mind...',
+        es: 'Cuéntame sobre el rol, el equipo o el proyecto...',
+        en: 'Tell me about the role, team, or project...',
       },
       submit: { es: 'Enviar mensaje', en: 'Send message' },
       sending: { es: 'Enviando...', en: 'Sending...' },
       successTitle: { es: 'Mensaje enviado', en: 'Message sent' },
       successText: {
-        es: 'Gracias por escribir. Te responderé lo antes posible.',
-        en: 'Thanks for reaching out. I will get back to you shortly.',
+        es: 'Gracias por escribir. Te responderé pronto.',
+        en: 'Thanks for reaching out. I will get back to you soon.',
       },
       fallbackNote: {
         es: 'Nota: Configura tu clave gratuita de Web3Forms en src/data/portfolio.ts para envío directo sin abrir tu app de correo.',
@@ -528,8 +528,8 @@ export const uiCopy = {
   },
   footer: {
     builtWith: {
-      es: 'Diseñado y desarrollado por Giovanny Salotto · Publicado en GitHub Pages',
-      en: 'Designed & built by Giovanny Salotto · Hosted on GitHub Pages',
+      es: 'Giovanny Salotto · Portafolio profesional',
+      en: 'Giovanny Salotto · Developer Portfolio',
     },
   },
 }
